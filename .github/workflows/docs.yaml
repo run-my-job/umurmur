@@ -3,7 +3,7 @@ permissions:
   contents: read
 
 on:
-  workflow_dispatch:
+  workflow_dispatch: null
   pull_request:
     types:
       - closed
@@ -11,7 +11,7 @@ on:
 jobs:
   update-contributors:
     if: github.event.pull_request.merged == true
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     permissions:
       contents: write
       pull-requests: write
